@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans antialiased text-white;
+  background: linear-gradient(to bottom right, #3b82f6, #8b5cf6);
+  min-height: 100vh;
+}
